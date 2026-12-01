@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.13
+
+- Docs: README **Install — Grok Build** now documents installing from the unofficial, self-hosted [grokbot-plugins](https://github.com/matthew-rutledge-dev/grokbot-plugins) catalog until the official xAI marketplace listing lands.
+- Bump manifests, MCP package and `VERSION` to `0.1.13`.
+
 ## 0.1.12
 
 - **Relay mode.** When `GROKBOTS_BRIDGE_URL` + `GROKBOTS_BRIDGE_KEY` are set and the target bot has no webhook here (env bot or roster), `send_prompt` sends the prompt to the bridge instead: one `POST <bridge>/grokbuild/prompt` with the client token as Bearer and `{bot, prompt, requestId, replyHint?}` (the body the bridge's GrokBuild adapter accepts). The bridge holds the routine key and delivers (with hold, retry and wake), so this computer needs no `GROKBOTS_WEBHOOK_URL` / `GROKBOTS_WEBHOOK_KEY` for that bot. The bot name is passed as given (lowercase bridge name). Results carry `mode: "relay"` and `bridgeState` (`delivered` / `held`).
