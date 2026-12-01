@@ -28,6 +28,17 @@ What it does **not** do: retry, run a relay server itself, or touch any undocume
 
 ## Install — Grok Build
 
+### Install from the self-hosted marketplace
+
+Until the official [xAI plugin-marketplace PR #1742](https://github.com/xai-org/plugin-marketplace/pull/1742) lands, you can install from the unofficial, self-hosted [grokbot-plugins](https://github.com/matthew-rutledge-dev/grokbot-plugins) marketplace:
+
+```bash
+grok plugin marketplace add matthew-rutledge-dev/grokbot-plugins
+grok plugin install grokbuild-grokbots --trust
+```
+
+That catalog pins a specific commit, so it may trail `main`. After install, run the bootstrap script once from the plugin root.
+
 Marketplace (once listed): install `grokbuild-grokbots` from the xAI plugin marketplace, then run the bootstrap script once from the plugin root.
 
 Local / manual:
